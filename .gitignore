@@ -1,0 +1,111 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Environment variables
+.env
+.env.local
+
+# Model files and caches
+*.bin
+*.safetensors
+*.ckpt
+*.pth
+*.pt
+models/
+checkpoints/
+diffusers/
+stable-diffusion/
+
+# HuggingFace cache
+.cache/
+huggingface/
+
+# Output files (generated content)
+output/
+outputs/
+generated/
+temp/
+tmp/
+
+# Video files
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+
+# Audio files
+*.wav
+*.mp3
+*.ogg
+*.flac
+
+# Image files (optional - uncomment if you don't want to track generated images)
+# *.png
+# *.jpg
+# *.jpeg
+# *.gif
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+
+# System files
+Thumbs.db
+.DS_Store
+
+# PyTorch/TensorFlow
+*.h5
+*.pb
+saved_model/
+
+# Large data files
+*.csv
+*.tsv
+*.parquet
+data/
+
+# Gradio
+gradio_cached_examples/
+flagged/

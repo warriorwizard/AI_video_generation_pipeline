@@ -1,0 +1,25 @@
+accelerate==0.22.0
+diffusers>=0.26.0
+gradio
+Pillow
+safetensors
+# torch
+torchvision
+transformers
+modelscope
+open_clip_torch
+opencv-python-headless
+opencv-python
+einops
+rotary-embedding-torch
+fairscale
+scipy
+imageio
+pytorch-lightning
+torchsde
+easydict
+protobuf==3.20.0
+addict
+moviepy==1.0.3
+peft
+edge-tts
